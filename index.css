@@ -1,0 +1,28 @@
+
+span{
+   color: yellow;
+
+
+}
+
+p, li {
+color: green;
+}
+
+.hello{
+color: blue;
+}
+
+.kiya{
+color: purple;
+}
+
+#nihal{
+color:pink;
+}
+
+
+*{
+color: blue;
+
+}
